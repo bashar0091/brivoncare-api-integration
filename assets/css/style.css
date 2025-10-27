@@ -1,0 +1,51 @@
+.tooltip_wrap {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+}
+
+.tooltip_wrap .tooltip_btn {
+    display: inline-block;
+    cursor: pointer;
+    user-select: none;
+    background: #000175;
+    color: #fff;
+    font-size: 12px;
+    padding: 2px;
+}
+
+.tooltip_wrap ul {
+    margin: 0;
+    list-style: none;
+    background: #fff;
+    border: 1px solid #ddd;
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    transform: translateY(-50%);
+    padding: 0;
+    min-width: 110px;
+    font-size: 12px;
+    margin-left: 15px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+.tooltip_wrap:hover ul {
+    margin-left: 5px;
+    opacity: 1;
+    visibility: visible;
+}
+
+.tooltip_wrap ul li {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    cursor: pointer;
+    user-select: none;
+}
+
+.tooltip_wrap ul li:last-child {
+    border-bottom: none;
+}
